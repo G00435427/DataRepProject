@@ -1,0 +1,567 @@
+#root {
+    min-height: 100vh;
+    background-color: #0b101b;
+    color: #e2e8f0;
+    --bs-body-color: #e2e8f0;
+    --bs-secondary-color: #94a3b8;
+    --bs-body-bg: #0b101b;
+    --bs-border-color: #293348;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: #f1f5f9;
+    font-weight: 700;
+}
+
+h1 {
+    letter-spacing: -1px;
+}
+
+p {
+    line-height: 1.6;
+}
+
+.text-muted {
+    color: #94a3b8 !important;
+}
+
+.text-primary {
+    color: #a78bfa !important;
+}
+
+.text-success {
+    color: #34d399 !important;
+}
+
+.text-info {
+    color: #60a5fa !important;
+}
+
+.text-warning {
+    color: #fbbf24 !important;
+}
+
+.text-secondary {
+    color: #94a3b8 !important;
+}
+
+.vault-navbar {
+    background-color: #111827 !important;
+    border-bottom: 1px solid #293348;
+    padding: 14px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar-brand {
+    font-size: 1.6rem;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    letter-spacing: -0.5px;
+}
+
+.brand-icon {
+    color: #a78bfa;
+    font-size: 1.8rem;
+}
+
+.brand-accent {
+    color: #a78bfa;
+}
+
+.vault-navbar .nav-link {
+    color: #94a3b8;
+    padding: 10px 14px !important;
+    border-radius: 8px;
+    margin: 2px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.vault-navbar .nav-link:hover {
+    background-color: #1e293b;
+    color: #ffffff;
+}
+
+.vault-navbar .nav-link.active {
+    background-color: #30234e;
+    color: #c4b5fd;
+}
+
+.card {
+    background-color: #151d2c;
+    color: #e2e8f0;
+    border: 1px solid #293348;
+    border-radius: 14px;
+}
+
+.card-title {
+    color: #f1f5f9;
+    font-weight: 700;
+}
+
+.card-footer {
+    background-color: transparent;
+    border-top: 1px solid #293348;
+    padding: 15px;
+}
+
+.shadow-sm {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15) !important;
+}
+
+.btn {
+    border-radius: 8px;
+    font-weight: 600;
+    padding: 9px 16px;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+}
+
+.btn-sm {
+    padding: 5px 10px;
+}
+
+.btn-primary {
+    --bs-btn-color: #ffffff;
+    --bs-btn-bg: #7c3aed;
+    --bs-btn-border-color: #7c3aed;
+    --bs-btn-hover-color: #ffffff;
+    --bs-btn-hover-bg: #6d28d9;
+    --bs-btn-hover-border-color: #6d28d9;
+    --bs-btn-active-bg: #5b21b6;
+    --bs-btn-active-border-color: #5b21b6;
+    --bs-btn-disabled-bg: #7c3aed;
+    --bs-btn-disabled-border-color: #7c3aed;
+}
+
+.btn-outline-primary {
+    --bs-btn-color: #c4b5fd;
+    --bs-btn-border-color: #7c3aed;
+    --bs-btn-hover-color: #ffffff;
+    --bs-btn-hover-bg: #7c3aed;
+    --bs-btn-hover-border-color: #7c3aed;
+}
+
+.btn-outline-secondary {
+    --bs-btn-color: #cbd5e1;
+    --bs-btn-border-color: #475569;
+    --bs-btn-hover-color: #ffffff;
+    --bs-btn-hover-bg: #334155;
+    --bs-btn-hover-border-color: #475569;
+}
+
+.btn-outline-danger {
+    --bs-btn-color: #f87171;
+    --bs-btn-border-color: #ef4444;
+    --bs-btn-hover-color: #ffffff;
+    --bs-btn-hover-bg: #dc2626;
+    --bs-btn-hover-border-color: #dc2626;
+}
+
+.btn-success {
+    --bs-btn-color: #ffffff;
+    --bs-btn-bg: #047857;
+    --bs-btn-border-color: #047857;
+    --bs-btn-hover-bg: #065f46;
+    --bs-btn-hover-border-color: #065f46;
+}
+
+.form-label {
+    color: #cbd5e1;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.form-control,
+.form-select {
+    background-color: #0f172a;
+    border: 1px solid #334155;
+    color: #e2e8f0;
+    border-radius: 8px;
+    padding: 11px 13px;
+    color-scheme: dark;
+}
+
+.form-select {
+    padding-right: 36px;
+    --bs-form-select-bg-img: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='%2394a3b8' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3E%3C/svg%3E");
+}
+
+.form-control:focus,
+.form-select:focus {
+    background-color: #111c30;
+    border-color: #8b5cf6;
+    color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.15);
+}
+
+.form-control::placeholder {
+    color: #64748b;
+}
+
+.form-select option {
+    background-color: #151d2c;
+    color: #e2e8f0;
+}
+
+.form-check-input {
+    background-color: #0f172a;
+    border-color: #475569;
+}
+
+.form-check-input:checked {
+    background-color: #7c3aed;
+    border-color: #7c3aed;
+}
+
+.form-check-label {
+    color: #cbd5e1;
+}
+
+.form-text {
+    color: #94a3b8;
+}
+
+.game-tile {
+    border-radius: 14px;
+    overflow: hidden;
+    transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+}
+
+.game-tile:hover {
+    transform: translateY(-5px);
+    border-color: #7c3aed;
+    box-shadow: 0 10px 30px rgba(124, 58, 237, 0.12) !important;
+}
+
+.game-cover {
+    height: 280px;
+    object-fit: cover;
+    width: 100%;
+    background-color: #111827;
+}
+
+.game-cover-placeholder {
+    height: 280px;
+    background: linear-gradient(145deg, #1e293b, #111827);
+    color: #94a3b8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.9rem;
+}
+
+.game-tile .card-title {
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.game-tile .card-body {
+    padding: 18px;
+}
+
+.game-tile p {
+    font-size: 0.9rem;
+    color: #cbd5e1;
+    margin-bottom: 10px;
+}
+
+.game-tile .card-footer {
+    border-top: 1px solid #293348;
+}
+
+.game-tile .card-text {
+    overflow-wrap: anywhere;
+}
+
+.progress {
+    background-color: #293348;
+    border-radius: 10px;
+    height: 12px;
+}
+
+.progress-bar {
+    background-color: #7c3aed;
+    border-radius: 10px;
+}
+
+.progress-bar.bg-success {
+    background-color: #047857 !important;
+}
+
+.game-tile .progress,
+.recommendation-card .progress {
+    height: 18px;
+}
+
+.badge {
+    border-radius: 6px;
+    padding: 7px 10px;
+    font-weight: 600;
+}
+
+.vault-hero {
+    background:
+        radial-gradient(
+            ellipse at top right,
+            rgba(124, 58, 237, 0.35),
+            transparent 60%
+        ),
+        linear-gradient(120deg, #151d2c, #211936);
+    border: 1px solid #3b305c;
+    color: white;
+    padding: 45px;
+    border-radius: 18px;
+}
+
+.vault-hero h1 {
+    font-size: 2.7rem;
+    font-weight: 800;
+    margin-bottom: 15px;
+    letter-spacing: -1.5px;
+}
+
+.vault-hero p {
+    color: #b4bdd0;
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+    max-width: 700px;
+}
+
+.summary-card {
+    border: 1px solid #293348;
+    border-radius: 14px;
+    transition: border-color 0.2s;
+}
+
+.summary-card:hover {
+    border-color: #7c3aed;
+}
+
+.summary-card h2 {
+    font-size: 2rem;
+    font-weight: 800;
+}
+
+.summary-card p {
+    font-size: 0.85rem;
+}
+
+.analytics-card {
+    border-radius: 14px;
+    min-width: 0;
+}
+
+.analytics-card h4 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.analytics-card .card-body {
+    padding: 20px;
+}
+
+.recharts-wrapper {
+    font-size: 12px;
+}
+
+.recharts-cartesian-grid line {
+    stroke: #334155;
+}
+
+.recharts-cartesian-axis-tick-value {
+    fill: #94a3b8;
+}
+
+.recharts-legend-item-text {
+    color: #cbd5e1 !important;
+}
+
+.recharts-default-tooltip {
+    background-color: #151d2c !important;
+    border: 1px solid #475569 !important;
+    border-radius: 8px;
+}
+
+.recharts-tooltip-label {
+    color: #f1f5f9;
+}
+
+.recharts-tooltip-item {
+    color: #e2e8f0 !important;
+}
+
+.recharts-tooltip-cursor {
+    fill: rgba(148, 163, 184, 0.08);
+}
+
+.recommendation-card {
+    border: 1px solid #6650a4;
+    border-radius: 14px;
+    overflow: hidden;
+    transition: transform 0.2s;
+}
+
+.recommendation-card:hover {
+    transform: translateY(-4px);
+}
+
+.recommendation-card .card-title {
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+.recommendation-reason {
+    background-color: #251e3e;
+    border: 1px solid #493873;
+    color: #c4b5fd;
+    padding: 14px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+}
+
+.alert {
+    border-radius: 10px;
+}
+
+.alert-info {
+    background-color: #172a40;
+    color: #93c5fd;
+    border-color: #29496a;
+}
+
+.alert-warning {
+    background-color: #352b18;
+    color: #fcd34d;
+    border-color: #665022;
+}
+
+.alert-danger {
+    background-color: #351e28;
+    color: #fca5a5;
+    border-color: #713044;
+}
+
+.spinner-border {
+    color: #a78bfa;
+}
+
+@media (max-width: 991px) {
+    .vault-navbar .navbar-collapse {
+        padding-top: 15px;
+    }
+}
+
+@media (max-width: 576px) {
+    .vault-hero {
+        padding: 25px;
+    }
+
+    .vault-hero h1 {
+        font-size: 1.9rem;
+    }
+
+    .vault-hero p {
+        font-size: 0.95rem;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    .summary-card h2 {
+        font-size: 1.6rem;
+    }
+
+    .game-cover,
+    .game-cover-placeholder {
+        height: 240px;
+    }
+
+    .analytics-card .card-body {
+        padding: 12px;
+    }
+}
+
+.game-cover {
+    object-position: center top;
+    transition: filter 0.3s ease;
+}
+
+.game-tile:hover .game-cover {
+    filter: brightness(1.08);
+}
+
+.game-cover-placeholder {
+    background: radial-gradient(
+        ellipse at center,
+        #30234e,
+        #111827
+    );
+}
+
+.game-tile .card-footer .btn {
+    flex: 1;
+    font-size: 0.85rem;
+}
+
+.game-tile .card-subtitle {
+    font-size: 0.85rem;
+}
+
+.game-tile .card-title {
+    overflow-wrap: anywhere;
+}
+
+.game-cover,
+.game-cover-placeholder {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 4;
+}
+
+.game-cover {
+    object-fit: contain;
+    object-position: center;
+    background-color: #111827;
+}
+
+.game-cover-placeholder {
+    flex-direction: column;
+    gap: 12px;
+    padding: 20px;
+    text-align: center;
+}
+
+.game-cover-placeholder svg {
+    color: #a78bfa;
+}
+
+.game-cover-placeholder span {
+    color: #e2e8f0;
+    font-size: 1.1rem;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.game-cover-placeholder small {
+    color: #94a3b8;
+    font-size: 0.8rem;
+}
